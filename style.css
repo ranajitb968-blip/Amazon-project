@@ -1,0 +1,418 @@
+*{
+    margin:0px;
+    font-family: Arial;
+    border: border-box;
+}
+.navbar{
+    /*this is height given to 60px*/
+    height: 60px;    /*change this 40*/
+    background-color: #0f1111;
+    color:white;
+    display: flex;
+    align-items:center ;
+    justify-content: space-evenly;
+}
+.nav-logo{
+    /*this is height given to 50px*/
+    height: 35px;
+    width: 100px;
+     
+}
+.logo{
+    background-image: url("amazon-logo.jpg");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    /*this is height given  50px*/
+    height: 32.9px;
+    width: 100px;
+   display: inline-block;
+   margin: 0;
+   padding: 0;
+
+}
+
+.border{
+    border: 2px solid transparent;
+}
+.border:hover{
+    border:2px solid white;
+}
+.nav-location {
+    display: flex;
+    align-items: center;
+    padding: 5px;
+    color: white;
+}
+
+.location-text {
+    display: flex;
+    flex-direction: column;  /* stack "Deliver to" above India */
+    line-height: 16px;
+    
+}
+
+.location-text .small {
+    font-size: 12px;
+    color: #cccc;
+}
+
+.location-text .big {
+    font-size: 14px;
+    font-weight: bold;
+    display: flex;
+    align-items: center; /* keep 📍 and India aligned */
+    gap: 3px; /* small spacing between icon and text */
+}
+
+.location-text .big i {
+    font-size: 14px;
+    color: rgb(248, 243, 243);
+}
+
+/**nav-search styles**/
+.nav-search{
+    display: flex;
+    justify-content: space-evenly;;
+    background-color: pink;
+    width: 720px;
+    height: 55px;
+    border-radius: 4px;
+}
+.search-select{
+    background-color: #f3f3f3;
+    width: 50px;
+    text-align: center;
+    border-top-left-radius: 4px;
+    border-bottom-left-radius:4px;
+    border:none;
+}
+
+.search-input{
+    width:100%;
+    font-size: 1rem;
+    border: none;
+}
+
+.search-icon{
+    width: 45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size:1.0rem ;
+    background-color: rgb(253, 180, 54);/*Amazon exact color is #febd68*/
+    border-top-right-radius: 4px;
+    border-bottom-right-radius:4px;
+    color: #0f1111;
+}
+
+/**nav-singin styles**/
+span{
+    font-size: 0.8rem;
+}
+
+.nav-second{
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+
+.nav-search:hover{
+    border: 2px solid orange;
+}
+
+/**nav-cart style*/
+.nav-cart i{  /**this i means selector of font-awesome icon */
+    font-size: 29px;
+}
+
+.nav-cart{
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+
+.panel {
+  height: 50px;
+  background-color: #232f3e;
+  display: flex;
+  color: white;
+  align-items: center;
+  justify-content: space-evenly;
+  font-family: 'Noto Sans Bengali', sans-serif;
+}
+
+/**.bengali-subline {
+  font-size: 12px;
+  color: #ccc;
+  margin-top: -5px;
+}*/
+
+.panel-ops p {
+  display: inline;
+  margin-left: 15px;  /* Space between better10px */
+}
+
+.panel-ops{
+    width: 79%;
+    font-size: 0.87rem;
+
+}
+
+.panel-deals{
+    font-size: 1.1rem;
+    font-weight: 700;
+}
+
+/**hero image style**/
+.hero-section {
+  background-image: url("image/amazon front page.jpg");
+  background-size: cover;
+  height: 450px; /*better 350 or 400px*/
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+}
+
+.hero-msg{
+    background-color: white;
+    color: black;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.85rem;/*0.85rem=14px*/
+    width: 80%;
+    margin-bottom: 30px;
+
+}
+
+.hero-msg a{
+    color: blue;
+}
+/**box style**/
+.box-section{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    background-color: #f2f7f6;
+}
+.box{
+  /* border: 2px  solid black;*/
+    height: 350px;
+    width: 23%;
+    background-color: white;
+    padding: 20px 0px 15px;
+    margin:15px; /*better5or15px*/
+    
+}
+
+.box-image{
+    height: 300px;
+    background-size: cover;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+}
+.box-contant{
+   margin-left: 1rem;
+   margin-right: 1rem;
+}
+
+.box-contant p{
+    color: #007185;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.box-section1 {
+  
+  display: flex;
+  justify-content: center;
+  background-color: #f2f7f6;
+  padding: 20px;
+}
+
+.box1 {
+  background-color: white;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.box-contant h1 {
+  text-align: left;
+  margin-bottom: 15px;
+}
+
+/*  this makes all images line up horizontally */
+.image-row {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 10px;
+  overflow-x: auto;  /* allows scrolling if not enough space */
+}
+
+/* styling for each image */
+.box-image1 {
+  width: 387px;
+  height: 370px;
+  background-size: cover;
+  background-position: center;
+  border-radius: 10px;
+  flex-shrink: 0; /* prevents image from shrinking */
+}
+
+
+/*product card container*/
+.main{
+   /* position: relative;*/
+    top: 10px;
+    /* background-color: rgb(196, 240, 240); */
+    /* filter: blur(8px); */
+    
+}
+.productBackgraound{
+    background-color: rgba(213, 247, 247,0.4);
+}
+.card-product-container{
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+
+    
+
+}
+.card-product{
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width:100%;
+    height: 560PX;
+    /*box-shadow: -10px -0px 20px rgba(196, 240, 240,0.5),
+    50px 50px 20px rgba(196, 240, 240,0.5);*/
+    padding: 10px;
+    /*border: 2PX SOLID PINK;*/
+}
+.card-product h2{
+    margin: 0;
+    padding: 10px;
+    
+}
+
+.card-product-nested-card {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    
+
+
+}
+/*
+.card-nested {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 1px solid rgb(196, 240, 240);
+    width: 185px;
+    height: 200px;
+    margin: 10px;
+    padding: 5px;
+    box-shadow: 0px 0px 10px rgba(196, 240, 240,0.5);
+}
+*/
+.card-nested p{
+    margin: 5px;
+}
+.card-nested img {
+    width: 158px;
+    height: 142px;
+    object-fit: cover;
+
+}
+.card-product-btn{
+    font-size: 14px;
+    align-self: flex-start;
+    margin: 7px 10px; 
+    padding-left: 0;
+    background-color: transparent;
+    border:none;
+    color:rgb(25, 105, 105)
+}
+.card-product-btn:hover{
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.footer{
+margin-top: 15px;
+}
+.foot-panel1{
+    background-color: #37475a;
+    color: white;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 0.95rem;
+}
+
+.foot-panel2{
+    background-color: #232f3e;
+    color: white;
+    height: 360px;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+ul{
+    margin-top: 25px;
+}
+
+ul a{
+    display: block;
+    font-size: 0.85rem;
+    margin-top: 10px;
+    color: #dddddd;
+}
+
+.foot-panel3{
+    background-color: #232f3e;
+    color: white;
+    border-top: 0.5px solid #d7dbe1;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.logo{
+     background-image: url("./image/amazon.png");
+   
+     background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: px;/* height40px*/
+    width: 100px;
+}
+ i{
+    
+    font-size: 2.5rem;
+}
+
+.foot-panel4{
+    background-color: #1d2121;
+    color: white;
+    height: 100px;
+     font-size: 0.85rem;
+   text-align: center;
+}
+
+.pages{
+    font-size: 0.9rem;
+    text-align: center;
+    padding-top: 25px;
+
+}
+
+.copyright{
+    padding: 10px;
+}
