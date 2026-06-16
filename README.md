@@ -24,3 +24,4 @@ amazon-clone/
 └── image/
 
  name - Ranajit bera 
+"# Amazon-project" 
